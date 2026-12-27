@@ -1,9 +1,9 @@
-c0bde329de3ca22e67e75608020a3326b94563436300637717843d7307d0c5c9  ardour_mcp-0.1.0-py3-none-any.whl
-0749cb1c643e15e8b8c0a0bb6b97cc8bddc4dbb291cfeb3eff37d39c9641335b  audio_hub_mcp-0.1.0-py3-none-any.whl
+10e96fa6f520699edc6011265b34e140c3e3a39db89d74e749b8056a0d0f7edf  ardour_mcp-0.1.0-py3-none-any.whl
+b577f1dddd886212d16c91ab4c4a267f521d35d1a9a5869de1874ba70fce9c74  audio_hub_mcp-0.1.0-py3-none-any.whl
 cae46379cc877f322ef3b9b4e082300f5b8d987f4190cc8e8c310a316ba29c3c  cubase_mcp-0.1.0-py3-none-any.whl
 8db8687ec2798678738d2a35fca492528611f26e26bcf9314111b017e7b01d67  komplete_mcp-0.1.0-py3-none-any.whl
 aaa28bd21292063174e6cb12147088261adb1219f9770b2f2f78a0081ffa627b  music_rag_mcp-0.1.0-py3-none-any.whl
 797ab8034d340fca2d359272d1e85b7363bc8beb7b335da818835e21ebbdd3b6  plugin_index_mcp-0.1.0-py3-none-any.whl
 1804c490e3913431c9f1a76998678935c786148ead4e3f2ca638d34bce091518  sonic_mcp-0.1.0-py3-none-any.whl
-ba8fc3b9b58e735dcb87d160f873fb2687fddeaf33174948d79d49e32b0ab01a  sv2_mcp-0.1.0-py3-none-any.whl
+865c0dc15294c70750db1421e8b3a4015a88690509c0cd7809f847a8dc4152b0  sv2_mcp-0.1.0-py3-none-any.whl
 a97c94fc8ac1780247ab61b981998fad1b6f3ee0b930fadbf93c5028c25042fd  vocaloid_mcp-0.1.0-py3-none-any.whl

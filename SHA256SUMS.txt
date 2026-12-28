@@ -1,5 +1,5 @@
 10e96fa6f520699edc6011265b34e140c3e3a39db89d74e749b8056a0d0f7edf  ardour_mcp-0.1.0-py3-none-any.whl
-b577f1dddd886212d16c91ab4c4a267f521d35d1a9a5869de1874ba70fce9c74  audio_hub_mcp-0.1.0-py3-none-any.whl
+8a81f97bea500aca148a15d9846c239ece0f2ed8489f3b3d5d4b79538ec23587  audio_hub_mcp-0.1.0-py3-none-any.whl
 cae46379cc877f322ef3b9b4e082300f5b8d987f4190cc8e8c310a316ba29c3c  cubase_mcp-0.1.0-py3-none-any.whl
 8db8687ec2798678738d2a35fca492528611f26e26bcf9314111b017e7b01d67  komplete_mcp-0.1.0-py3-none-any.whl
 aaa28bd21292063174e6cb12147088261adb1219f9770b2f2f78a0081ffa627b  music_rag_mcp-0.1.0-py3-none-any.whl
